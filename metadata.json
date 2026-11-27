@@ -1,0 +1,6 @@
+{
+  "name": "Boulangerie Luciano",
+  "description": "Site officiel de la Boulangerie Luciano à Andapa, Région SAVA, Madagascar : viennoiseries, brioches, pains gourmands, Mofogasy et commande directe sur WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
